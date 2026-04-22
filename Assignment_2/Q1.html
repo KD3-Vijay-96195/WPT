@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        .container{
+           
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            background-color: rgb(236, 242, 242);
+            flex-wrap: wrap;
+            
+        }
+        /* @media screen and (max-width:320px) {
+            .container{
+                flex-direction: column;
+            }
+            
+        }
+        @media screen and (min-width:) {
+            
+        } */
+
+        .myclass{
+            /* text-align: center; */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            text-align: center;
+            align-items: center;
+            margin: 20px;
+            background-color:bisque;
+            padding: 20px;
+            box-shadow: 0px 0px 20px 0px purple;
+            border-radius: 10px;
+        }
+
+        .myclass:hover{
+            transform: scale(1.1);
+            transition: 300ms;
+        }
+        .one{
+            width: 100px;
+            height: min-content;
+            background-color: green;
+            padding: 5px;
+            color: aliceblue;
+            box-shadow:  0px 0px 20px 0px purple;
+            border-radius: 10px;
+        }
+
+        .one:hover{
+            background-color: rgb(232, 11, 11);
+            transform: scale(1.1);
+            transition: 300ms;
+
+        }
+    </style> 
+</head>
+<body>
+
+    
+    <h2 style="text-align: center;">Our Product</h2>
+    <div class="container">
+        <div class="myclass">
+            <div><img src="./lap.webp" width="100px" height="100px"></div>
+            <h4>Product 1</h4>
+            <div>High-quality Product that meets your needs</div>
+            <div><h2 style="color: rgb(165, 83, 42);">$805.08</h2></div>
+            <div class="one">
+                Add to Cart
+            </div>
+        </div>
+
+         <div class="myclass">
+            <div><img src="./backpack.webp" width="100px" height="100px"></div>
+            <h2>Product 1</h2>
+            <div>High-quality Product that meets your needs</div>
+            <div><h2 style="color: rgb(165, 83, 42);">$500.96</h2></div>
+            <div class="one">
+                Add to Cart
+            </div>
+        </div>
+
+        <div class="myclass">
+            <div><img src="./phone.jpg" width="100px" height="100px"></div>
+            <h2>Product 1</h2>
+            <div>High-quality Product that meets your needs</div>
+            <div><h2 style="color: rgb(165, 83, 42);">$300.15</h2></div>
+            <div class="one">
+                Add to Cart
+            </div>
+        </div>
+    </div>
+</body>
+</html>
